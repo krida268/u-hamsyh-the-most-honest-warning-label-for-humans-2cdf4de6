@@ -5,11 +5,12 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// Final label: the shower-argument truth — everyone rehearses the perfect
-// comeback alone, wins it, and then says none of it face to face. Reads as
-// packaging copy, lands by understatement, and repeats well.
+// Revised label (round 1: 294/1667): packaging legalese turned on human
+// behaviour — ask what's wrong more than twice and the warranty voids,
+// because the unit says "nothing" and means the opposite. Deadpan label
+// voice, universally recognised, punchline on the final word.
 const label =
-  "WARNING: rehearses arguments in the shower, wins every one, and says none of it in person.";
+  "Warranty void if asked 'what's wrong' more than twice; unit will say 'nothing' and mean the opposite.";
 
 const words = label.split(/\s+/).length;
 if (words > 25) {
